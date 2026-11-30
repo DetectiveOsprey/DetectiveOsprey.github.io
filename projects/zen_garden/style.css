@@ -363,7 +363,7 @@ card img {
 #hero::before {
   content: "HOME OF THE GRASSHOPPERS";
   font-size: 2.5em;
-  font-family: "Bricolage_Grotesque", sans-serif;
+  font-family: "Bricolage_Grotesque", "Verdana", sans-serif;
   color: #F2620f;
   background-color: #6D7722;
   border: solid 5px #6D7722;
@@ -492,4 +492,8 @@ body *:focus-visible {
   margin-right: auto;
   text-align: center;
   display: block;
+}
+
+.more-link a, .calendar-button a, #apply a {
+  font-family: "Bricolage-Grotesque", "Verdana", sans-serif;
 }
