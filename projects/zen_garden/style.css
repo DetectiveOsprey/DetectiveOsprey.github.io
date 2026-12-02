@@ -165,7 +165,7 @@ a:hover, a:active {
 }
 
 #branding img {
-  width: 25%;
+  width: 65%;
   height: auto;
 }
 
@@ -526,18 +526,21 @@ body *:focus-visible {
     width: 200px;
     text-align: center;
     margin: 0;
-    display: block;
-    margin-inline: auto;
+  }
+
+  #main-nav ul {
+    text-align: center;
+    
   }
 
   #main-nav {
     height: 300px;
     margin-top: 20px;
-    display: block;
-    margin-inline: auto;
+    /*display: block;
+    margin-inline: auto;*/
   }
 
-  body {
+  /*body {
     display: grid;
     grid:
     "gap header gap2" auto
@@ -545,7 +548,7 @@ body *:focus-visible {
     "gap footer gap2" auto
     / 25px 450px 25px;
 
-  }
+  }*/
 
   body > * {
     padding: 10px;
@@ -556,8 +559,8 @@ body *:focus-visible {
     height: auto;
     display: block;
     margin-left: 10px;
-     display: block;
-    margin-inline: auto;
+    /*display: block;
+    margin-inline: auto;*/
   }
 
   .card-list .card {
@@ -577,8 +580,8 @@ body *:focus-visible {
     padding: 0 5px;
     text-align: center;
     
-    display: block;
-    margin-inline: auto;
+    /*display: block;
+    margin-inline: auto;*/
     width: 400px;
 
   }
@@ -590,15 +593,15 @@ body *:focus-visible {
 
   }
 
-  .hero-text, .event-list {
+  /*.hero-text, .event-list {
     margin-left: 320px;
     margin-right: 320px;
-  }
+  }*/
 
-  #extend-header {
+  /*#extend-header {
     display: block;
     margin-inline: auto;
-  }
+  }*/
 
   #hero::after, #news::after, #events::after, #quick-links::after {
     content: "";
@@ -624,10 +627,10 @@ body *:focus-visible {
     / 1fr;
   }
 
-  .card-list {
+  /*.card-list {
     margin-left: 320px;
     margin-right: 320px;
-  }
+  }*/
 
   .card-list img {
     width: 80%;
@@ -666,7 +669,7 @@ body *:focus-visible {
 
   
 
-  .quick-link-list {
+  /*.quick-link-list {
     margin-left: 320px;
     margin-right: 320px;
   }
@@ -683,7 +686,7 @@ body *:focus-visible {
     margin-right: 320px;
     margin-left: 320px;
    
-  }
+  }*/
 
   #disclaimer::after {
     content: "For the best possible website viewing experience, please use a desktop device.";
@@ -696,7 +699,7 @@ body *:focus-visible {
   width: 90%;          
   height: 3px;        
   background: #F2620f;    
-  margin: 65px auto 0; 
+  margin: 65px auto 0;
   margin-bottom: 40px;
   margin-top: 50px;
   
@@ -713,11 +716,11 @@ body *:focus-visible {
     margin-top: 25px;
   }
 
-  #utility-nav {
+  /*#utility-nav {
     display: block;
     margin-inline: auto;
 
-  }
+  }*/
 
 
 
