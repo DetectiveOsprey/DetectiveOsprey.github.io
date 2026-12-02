@@ -84,6 +84,7 @@ a:hover, a:active {
   background-image: url("images/icon1.png");
   background-size: contain;
   background-repeat: no-repeat;
+  transform: translateY(-4.5px); 
 
 }
 
@@ -97,7 +98,7 @@ a:hover, a:active {
   background-image: url("images/icon2.png");
   background-size: contain;
   background-repeat: no-repeat;
-
+  transform: translateY(-4.5px); 
 }
 
 #careers::before {
@@ -110,7 +111,7 @@ a:hover, a:active {
   background-image: url("images/icon3.png");
   background-size: contain;
   background-repeat: no-repeat;
-
+  transform: translateY(-4.5px); 
 }
 
 #engage::before {
@@ -123,7 +124,7 @@ a:hover, a:active {
   background-image: url("images/icon4.png");
   background-size: contain;
   background-repeat: no-repeat;
-
+  transform: translateY(-4.5px); 
 }
 
 #district::before {
@@ -136,7 +137,7 @@ a:hover, a:active {
   background-image: url("images/icon5.png");
   background-size: contain;
   background-repeat: no-repeat;
-
+  transform: translateY(-4.5px); 
 }
 
 #crisis::before {
@@ -149,7 +150,7 @@ a:hover, a:active {
   background-image: url("images/icon6.png");
   background-size: contain;
   background-repeat: no-repeat;
-
+  transform: translateY(-4.5px); 
 }
 
 .menu {
@@ -164,7 +165,7 @@ a:hover, a:active {
 }
 
 #branding img {
-  width: 30%;
+  width: 25%;
   height: auto;
 }
 
@@ -173,6 +174,7 @@ a:hover, a:active {
   border: solid 3px black;
   background-color: #35400C;
   width: auto;
+  margin: 6px;
 }
 
 .button a, .button a:link, .button a:visited {
@@ -320,7 +322,7 @@ main {
 }
 
 #link-header { grid-area: link-header; }
-#icon1 { grid-area: icon1; }
+#icon1 { grid-area: icon1;  }
 #icon2 { grid-area: icon2; }
 #icon3 { grid-area: icon3; }
 #icon4 { grid-area: icon4; }
@@ -494,6 +496,183 @@ body *:focus-visible {
   display: block;
 }
 
-.more-link a, .calendar-button a, #apply a {
-  font-family: "Bricolage-Grotesque", "Verdana", sans-serif;
+.more-link a, .calendar-button a, #apply a, .button {
+  font-family: "Bricolage_Grotesque", "Verdana", sans-serif;
 }
+
+#social {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  #main-nav ul.menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    list-style: none;
+    width: 200px;
+    text-align: center;
+    margin: 0;
+    display: block;
+    margin-inline: auto;
+  }
+
+  #main-nav {
+    height: 300px;
+    margin-top: 20px;
+    display: block;
+    margin-inline: auto;
+  }
+
+  body {
+    display: grid;
+    grid:
+    "gap header gap2" auto
+    "gap main gap2"  auto
+    "gap footer gap2" auto
+    / 25px 450px 25px;
+
+  }
+
+  body > * {
+    padding: 10px;
+  }  
+
+  .hero-image {
+    width: 35%;
+    height: auto;
+    display: block;
+    margin-left: 10px;
+     display: block;
+    margin-inline: auto;
+  }
+
+  .card-list .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+  }
+
+  #hero::before {
+    content: "HOME OF THE GRASSHOPPERS";
+    font-size: 1.5em;
+    font-family: "Bricolage_Grotesque", "Verdana", sans-serif;
+    color: #F2620f;
+    background-color: #6D7722;
+    border: solid 5px #6D7722;
+    padding: 0 5px;
+    text-align: center;
+    
+    display: block;
+    margin-inline: auto;
+    width: 400px;
+
+  }
+
+  .quick-link-list li {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+
+  }
+
+  .hero-text, .event-list {
+    margin-left: 320px;
+    margin-right: 320px;
+  }
+
+  #extend-header {
+    display: block;
+    margin-inline: auto;
+  }
+
+  #hero::after, #news::after, #events::after, #quick-links::after {
+    content: "";
+    display: block;
+    width: 40%;          
+    height: 3px;        
+    background: #F2620f;    
+    margin: 65px auto 0; 
+    margin-bottom: 40px;
+  }
+
+
+  .card-list {
+    display: grid;
+    grid:
+    "news-header" 0.25fr
+    "card1" auto
+    "card2" auto
+    "card3" auto
+    "card4" auto
+    "card5" auto
+    "card6" auto
+    / 1fr;
+  }
+
+  .card-list {
+    margin-left: 320px;
+    margin-right: 320px;
+  }
+
+  .card-list img {
+    width: 80%;
+    height: auto;
+  }
+
+  #news-header {
+    text-align: center;
+  }
+
+  .quick-link-list {
+    display: grid;
+    grid:
+   "link-header" 0.25fr
+    "icon1"  3fr
+    "icon2" 3fr
+    "icon3" 3fr
+    "icon4" 3fr
+    "icon5" 3fr
+    "icon6" 3fr
+    "icon7" 3fr
+    "icon8" 3fr
+    "icon9" 3fr
+    "icon10" 3fr
+    "icon11" 3fr
+    / 1fr;
+
+    margin-bottom: 30px;
+
+  }
+
+  .quick-link-list img {
+    width: 25%;
+    height: auto;
+  }
+
+  .quick-link-list img:hover {
+  width: 26%;
+  height: auto;
+  }
+
+  .quick-link-list {
+    margin-left: 320px;
+    margin-right: 320px;
+  }
+
+  #footer-main {
+    margin-left: 320px;
+    margin-right: 320px;
+    display: grid;
+    grid:
+    "footer-header footer-middle footer-links" auto
+    "footer-legal footer-legal footer-legal" auto
+    / 1fr              1fr           1fr;
+  }
+
+  
+
+
+}
+
