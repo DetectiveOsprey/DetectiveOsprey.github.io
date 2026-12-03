@@ -1,7 +1,8 @@
 /*
   ITD110 Zen Garden Project
   Your name: Olivia Ferrill :)
-  Your design concept (one sentence): grasshopper themed! (to bring our mascot into existence)
+  Your design concept (one sentence): grasshopper themed!
+  (to bring our mascot into existence)
 
   All of your CSS goes in this file.
 */
@@ -9,7 +10,8 @@
 
 @font-face {
     font-family: 'Bricolage_Grotesque';
-    src: url('../../fonts/bricolage-grotesque-semi-bold.ttf') format('truetype');
+    src: url('../../fonts/bricolage-grotesque-semi-bold.ttf')
+    format('truetype');
     font-weight: 200 800;
     font-style: normal;
 }
@@ -462,12 +464,14 @@ body *:focus-visible {
   opacity: 0.01;
 }
 
-#card1-image, #card2-image, #card3-image, #card4-image, #card5-image, #card6-image {
+#card1-image, #card2-image, #card3-image, #card4-image, #card5-image, 
+#card6-image {
   width: 325px;
   height: 325px;
 }
 
-#card1-image img, #card2-image img, #card3-image img, #card4-image img, #card5-image img, #card6-image img {
+#card1-image img, #card2-image img, #card3-image img, #card4-image img, 
+#card5-image img, #card6-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
