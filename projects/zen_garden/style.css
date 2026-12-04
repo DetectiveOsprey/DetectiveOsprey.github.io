@@ -9,21 +9,24 @@
 
 
 @font-face {
-    font-family: 'Bricolage_Grotesque';
-    src: url('../../fonts/bricolage-grotesque-semi-bold.ttf')
-    format('truetype');
-    font-weight: 200 800;
-    font-style: normal;
+  /* Adds the heading font */
+  font-family: 'Bricolage_Grotesque';
+  src: url('../../fonts/bricolage-grotesque-semi-bold.ttf')
+  format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
 }
 
 @font-face {
-    font-family: 'Plus_Jakarta_Sans';
-    src: url('../../fonts/plus-jakarta-sans.ttf') format('truetype');
-    font-weight: 200 800;
-    font-style: normal;
+  /* Adds the body text font */
+  font-family: 'Plus_Jakarta_Sans';
+  src: url('../../fonts/plus-jakarta-sans.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
 }    
 
 html {
+  /* Fallback background color if the background image doesn't load */
   background-color: #fff6ec;
   margin: 0;
 }
@@ -36,6 +39,7 @@ h1, h2, h3, h4, h5, h6 {
 body {
   font-family: 'Plus_Jakarta_Sans', 'Arial', sans-serif;
   color: #35400C;
+  /* Adds grasshopper background image */
   background-image: url("images/background-image.png");
   background-size: cover;
   background-position: center;
@@ -54,6 +58,7 @@ a:hover, a:active {
 }
 
 #top-nav {
+  /* Makes the top-nav items lined up in a row */
   display: flex;
   justify-content: space-around;
   list-style: none;
@@ -77,6 +82,7 @@ a:hover, a:active {
 }
 
 #contact::before {
+  /* Adds the link's icon */
   content: "";
   position: absolute;
   left: 0;
@@ -91,6 +97,7 @@ a:hover, a:active {
 }
 
 #calendars::before {
+  /* Adds the link's icon */
   content: "";
   position: absolute;
   left: 0;
@@ -104,6 +111,7 @@ a:hover, a:active {
 }
 
 #careers::before {
+  /* Adds the link's icon */
   content: "";
   position: absolute;
   left: 0;
@@ -117,6 +125,7 @@ a:hover, a:active {
 }
 
 #engage::before {
+  /* Adds the link's icon */
   content: "";
   position: absolute;
   left: 0;
@@ -130,6 +139,7 @@ a:hover, a:active {
 }
 
 #district::before {
+  /* Adds the link's icon */
   content: "";
   position: absolute;
   left: 0;
@@ -143,6 +153,7 @@ a:hover, a:active {
 }
 
 #crisis::before {
+  /* Adds the link's icon */
   content: "";
   position: absolute;
   left: 0;
@@ -162,6 +173,7 @@ a:hover, a:active {
 }
 
 .hero-image {
+  /* Makes the hero image the width of the grid column */
   width: 100%;
   height: auto;
 }
@@ -172,6 +184,7 @@ a:hover, a:active {
 }
 
 .button {
+  /* Styles the buttons */
   padding: 8px;
   border: solid 3px black;
   background-color: #35400C;
@@ -204,11 +217,14 @@ a:hover, a:active {
 }
 
 .card img {
+  /* Makes all of the news images the same width */
   width: 20%;
   height: auto;
+  border: solid 3px #ab9876;
 }
 
 .quick-link-list img {
+  /* Makes all of the icons the same size */
   width: 20%;
   height: auto;
 }
@@ -220,6 +236,7 @@ a:hover, a:active {
 }
 
 #skip-link {
+  /* Hides the skip to content link */
   display: none;
 }
 
@@ -239,6 +256,7 @@ a:hover, a:active {
 }
 
 body {
+  /* The main grid that creates the gaps on the sides and big main area */
     display: grid;
     grid:
     "gap header gap2" auto
@@ -251,13 +269,12 @@ body > * {
   padding: 10px;
 }
 
-
-
 #extend-header { grid-area: header; }
 main { grid-area: main; }
 footer { grid-area: footer; }
 
 main {
+  /* The grid for the main part of the page excluding the header and footer */
   display: grid;
   grid:
     "hero" auto
@@ -273,6 +290,7 @@ main {
 #quick-links { grid-area: icons; }
 
 .card-list {
+  /* Puts the news cards in a grid */
   display: grid;
   grid:
    "news-header news-header news-header" 0.25fr
@@ -297,6 +315,7 @@ main {
 .more-link {grid-area: footer; }
 
 .quick-link-list {
+  /* puts the icons and links in a grid */
   display: grid;
   grid:
    "link-header link-header link-header" 0.25fr
@@ -334,6 +353,7 @@ main {
 #icon11 { grid-area: icon11; }
 
 #footer-main {
+  /* Puts the different elements of the footer in a grid */
   padding: 5px;
   display: grid;
   grid:
@@ -356,12 +376,9 @@ footer {
   margin-top: 30px;
 }
 
-card img {
-  width: 100%;
-  height: auto;
-}
 
 #hero::before {
+  /* Adds the pseudo element text above the hero image */
   content: "HOME OF THE GRASSHOPPERS";
   font-size: 2.5rem;
   font-family: "Bricolage_Grotesque", "Verdana", sans-serif;
@@ -378,6 +395,7 @@ card img {
 }
 
 #hero::after, #news::after, #events::after, #quick-links::after {
+  /* Adds the pseudo element lines below the hero image, news, events, and quick links */
   content: "";
   display: block;
   width: 90%;          
@@ -389,6 +407,7 @@ card img {
 }
 
 aside::after {
+  /* Adds the pseudo element line below the aside */
   content: "";
   display: block;
   width: 90%;          
@@ -454,30 +473,35 @@ aside::after {
 }
 
 body *:focus-visible {
+  /* Changes the color of the focus outline */
   outline: 3px solid  #F2620f;
   opacity: 0.75;
   border-radius: 5;
 }
 
 ::selection {
+  /* Changes the color of the text selection */
   background-color: #a6b05a;
   opacity: 0.01;
 }
 
 #card1-image, #card2-image, #card3-image, #card4-image, #card5-image, 
 #card6-image {
+  /* Makes all of the divs surrounding the images the same size */
   width: 325px;
   height: 325px;
 }
 
 #card1-image img, #card2-image img, #card3-image img, #card4-image img, 
 #card5-image img, #card6-image img {
+  /* Fits the images to cover the divs */
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
 .more-link {
+  /* Styles button */
   width: 250px;
   margin-left: auto;
   margin-right: auto;
@@ -485,6 +509,7 @@ body *:focus-visible {
 }
 
 .calendar-button {
+  /* Styles button */
   width: 200px;
   margin-left: auto;
   margin-right: auto;
@@ -492,6 +517,7 @@ body *:focus-visible {
 }
 
 #apply {
+  /* Styles button */
   width: 200px;
   margin-left: auto;
   margin-right: auto;
@@ -504,30 +530,38 @@ body *:focus-visible {
 }
 
 #social {
+  /* Hides the instagram icon */
   display: none;
 }
 
 @keyframes bounce-big {
+  /* Creates the animation for the header on desktop */
   0% {transform: translateX(-1.5rem);}
   100% {transform: translateX(1.5rem);}
 }
 
  @keyframes bounce-small {
+  /* Creates the animation for the header on mobile */
   0% {transform: translateX(-0.6rem);}
   100% {transform: translateX(0.6rem);}
   }
 
 @keyframes expand {
+  /* Creates the icon hover animation */
   0% {transform: scale(1);}
   100% {transform: scale(1.05);}
 }
 
 .icon:hover {
+  /* Makes the icons do the animation when hovered over */
   animation: expand 0.5s alternate infinite;
 }
 
 @media (max-width: 600px) {
+  /* Changes the layout for mobile devices */
+
   #main-nav ul.menu {
+    /* Makes the nav buttons in a column */
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -555,12 +589,14 @@ body *:focus-visible {
   }  
 
   .hero-image img {
+    /* Changes the size of the hero image */
     width: 95%;
     height: auto;
     text-align: center;
   }
 
   .card-list .card {
+    /* Makes the news cards in a column */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -568,6 +604,7 @@ body *:focus-visible {
   }
 
   #hero::before {
+    /* Changes the size of the pseudo element header */
     content: "HOME OF THE GRASSHOPPERS";
     font-size: 1.5rem;
     font-family: "Bricolage_Grotesque", "Verdana", sans-serif;
@@ -584,6 +621,7 @@ body *:focus-visible {
   }
 
   .quick-link-list li {
+    /* Changes the icons into a column */
     list-style: none;
     display: flex;
     flex-direction: column;
@@ -592,9 +630,10 @@ body *:focus-visible {
 
 
   #hero::after, #news::after, #events::after, #quick-links::after {
+    /* Changes the size of the pseudo element lines */
     content: "";
     display: block;
-    width: 40%;          
+    width: 40vw;          
     height: 3px;        
     background: #F2620f;    
     margin: 65px auto 0; 
@@ -603,6 +642,7 @@ body *:focus-visible {
 
 
   .card-list {
+    /* Puts the news cards in a column */
     display: grid;
     grid:
     "news-header" 0.25fr
@@ -617,6 +657,7 @@ body *:focus-visible {
 
 
   .card-list img {
+    /* Changes the size of the news cards */
     width: 80%;
     height: auto;
   }
@@ -626,6 +667,7 @@ body *:focus-visible {
   }
 
   .quick-link-list {
+    /* Puts the icons in a column */
     display: grid;
     grid:
    "link-header" 0.25fr
@@ -647,16 +689,19 @@ body *:focus-visible {
   }
 
   .quick-link-list img {
+    /* Changes the size of the icons */
     width: 25%;
     height: auto;
   }
 
   #disclaimer::after {
+    /* Adds text to the disclaimer on mobile */
     content: "For the best possible website viewing experience, please use a desktop device.";
     margin-top: 0px;
   }
 
   #utility-nav::before {
+    /* Pseudo element line */
   content: "";
   display: block;
   height: 3px;        
@@ -669,6 +714,7 @@ body *:focus-visible {
   }
 
   aside::after {
+    /* Pseudo element line */
     content: "";
     display: block;
     width: 90%;          
@@ -680,6 +726,7 @@ body *:focus-visible {
   }
 
   #hero::after, #news::after, #events::after, #quick-links::after {
+    /* Pseudo element lines */
   content: "";
   display: block;          
   height: 3px;        
