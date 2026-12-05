@@ -493,7 +493,7 @@ body *:focus-visible {
   /* Changes the color of the focus outline */
   outline: 3px solid  #F2620f;
   opacity: 0.75;
-  border-radius: 5;
+  border-radius: 5px;
 }
 
 ::selection {
