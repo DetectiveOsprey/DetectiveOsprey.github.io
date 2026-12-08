@@ -201,7 +201,7 @@ a:hover, a:active {
   height: auto;
 }
 
-.button {
+.button, button {
   /* Styles the buttons */
   padding: 8px;
   border: solid 3px black;
@@ -210,11 +210,11 @@ a:hover, a:active {
   margin: 6px;
 }
 
-.button a, .button a:link, .button a:visited {
+.button a, .button a:link, .button a:visited, button a, button a:link, button a:visited {
   color: #f2dfbb;
 }
 
-.button a:hover, .button a:active {
+.button a:hover, .button a:active, button a:hover, button a:active {
   color: #ab9876;
 }
 
@@ -445,7 +445,7 @@ aside::after {
 }
 
 #legal-body::after {
-  content: "Grasshopper Image Credits: Pixneo, Animalia.bio, Rob Felix - Journal of Orthoptera Research, Picryl, CyclicalCore - DeviantArt. All images are lisenced for personal use under Creative Commons.";
+  content: "Grasshopper Image Credits: Pixneo, Animalia.bio, Rob Felix - Journal of Orthoptera Research, Picryl, CyclicalCore - DeviantArt. All images are licensed for personal use under Creative Commons.";
   display: inline-block;
   font-size: 0.75rem;
   line-height: 1.3;
@@ -542,8 +542,9 @@ body *:focus-visible {
   display: block;
 }
 
-#apply:hover, .more-link-button:hover, .calendar-button:hover, .button:hover, .more-link:hover {
+#apply:hover, .more-link-button:hover, .calendar-button:hover, .button:hover, .more-link:hover, button:hover {
   animation: expand 0.25s forwards;
+  cursor: pointer;
 }
 
 .more-link a, .calendar-button a, #apply a, .button {
@@ -566,6 +567,17 @@ body *:focus-visible {
   align-items: center;
   gap: 10px;
 }
+
+button {
+  color: #f2dfbb;
+  text-decoration: underline;
+  font-family: "Bricolage_Grotesque", "Verdana", sans-serif;
+  width: 200px;
+  display: block;
+  margin: 0 auto;
+}
+
+
 
 @media (max-width: 600px) {
   /* Changes the layout for mobile devices */
