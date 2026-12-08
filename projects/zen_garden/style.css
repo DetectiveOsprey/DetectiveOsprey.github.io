@@ -188,6 +188,8 @@ a:hover, a:active {
   display: flex;
   justify-content: space-around;
   list-style: none;
+  position: relative;
+  z-index: 1;
 }
 
 .hero-image {
@@ -408,7 +410,7 @@ footer {
   margin: 0 auto 15px auto;
 
   animation: bounce-big 1s alternate infinite;
-  z-index: 0;
+
 }
 
 #hero::after, #news::after, #events::after, #quick-links::after {
@@ -760,5 +762,3 @@ button {
 
 
 }
-
-
