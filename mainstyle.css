@@ -20,7 +20,7 @@
         background: linear-gradient(135deg, rgba(190, 239, 250, 1) 
             0%, rgba(120, 225, 227, 1) 50%, 
             rgba(151, 222, 204, 1) 100%); 
-        font-family: 'Traveling_Typewriter', serif;
+        font-family: 'Traveling_Typewriter', 'Courier New', serif;
         /* credit to Carl Krull for designing this font, it's awesome! */
         padding: 20px;
         box-sizing: border-box;
@@ -39,7 +39,7 @@
     }
 
     h1, h2, h3, h4, h5, h6 {
-        font-family: 'American_Typewriter', serif;
+        font-family: 'Traveling_Typewriter', 'Courier New', serif;
     }
 
     a, button {
